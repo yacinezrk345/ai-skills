@@ -1,3 +1,6 @@
+## Solo and Short on Time? Run a 7-Day Loop Instead of Chasing Every Trend
+Day 1–2 score product ideas with evidence. Day 3 kill weak ones. Day 4–6 make one video per survivor. Day 7 read messages/orders and decide. Two 6-agent skills help run the loop: AI Video Skill for Every Language (https://yacinez.gumroad.com/l/lgfxzb) and Winning Products Finder (https://yacinez.gumroad.com/l/winning-products-finder). Free Lite trial: https://yacinez.gumroad.com/l/cwhcjs — $19/month, $99/6 months, $179/year, code LAUNCH30 = 30% off for the first 15. No guaranteed views, sales or profit.
+
 # AI Skills
 
 ## Stop Asking AI for Ideas. Make It Show Evidence First
@@ -47,5 +50,3 @@ What you can verify yourself before buying:
 - **Preview videos** on the Gumroad pages: AI Video Skill (0:28) and Winning Products Finder (0:30).
 - **Free Lite Trial** for AI Video Skill: https://yacinez.gumroad.com/l/cwhcjs — try it before paying.
 - **Listed contents:** AI Video Skill lists 17 reference files and 3 worked examples; Winning Products Finder lists a 6-agent workflow (Market Researcher, Trend Analyst, Competition Analyzer, Profit Calculator, Sourcing Advisor, Launch Planner) and a 111.3 KB ZIP.
-
-Results will only be added to this section when they are real and checkable — with a source, a date, and a link or screenshot to verify.
