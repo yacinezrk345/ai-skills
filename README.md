@@ -1,14 +1,9 @@
-## 🚦 Nothing Ships Without a Gate
-AI produces fast; it does not know when something should not go out yet. Both skills stop on purpose: the AI Video Skill requires scenario approval before production and an explicit go-ahead before publishing that exact cut; Winning Products Finder requires demand evidence from 2+ sources, supplier quotes, and margin math before any TEST verdict. A gate turns an AI mistake into a cheap correction instead of a published error or a paid ad test.
-Both skills: **$19/month · $99/6 months · $179/year** — code **LAUNCH30** = 30% off for the first 15 buyers.
-- 🎬 AI Video Skill for Every Language: https://yacinez.gumroad.com/l/lgfxzb
-- 🆓 Free Lite Trial: https://yacinez.gumroad.com/l/cwhcjs
-- 🔎 Winning Products Finder: https://yacinez.gumroad.com/l/winning-products-finder
-
-## Solo and Short on Time? Run a 7-Day Loop Instead of Chasing Every Trend
-Day 1–2 score product ideas with evidence. Day 3 kill weak ones. Day 4–6 make one video per survivor. Day 7 read messages/orders and decide. Two 6-agent skills help run the loop: AI Video Skill for Every Language (https://yacinez.gumroad.com/l/lgfxzb) and Winning Products Finder (https://yacinez.gumroad.com/l/winning-products-finder). Free Lite trial: https://yacinez.gumroad.com/l/cwhcjs — $19/month, $99/6 months, $179/year, code LAUNCH30 = 30% off for the first 15. No guaranteed views, sales or profit.
-
-# AI Skills
+## Build a Library, Not One-Offs: Why Your Second Video and Second Product Test Should Cost Less Than Your First
+Stop starting from a blank page: save hooks, caption rules, scoring sheets, supplier questions and trackers so each run adds one tested piece and the next run costs less.
+- AI Video Skill for Every Language: 6 agents, full pipeline in any language (incl. Arabic/Darija RTL), real moving clips, phrase-synced captions, publish gate — https://yacinez.gumroad.com/l/lgfxzb
+- Winning Products Finder: 6 agents, market-first proof, /10 then /16 scoring, supplier quotes, margin floor, TEST/FIX FIRST/KILL verdicts — https://yacinez.gumroad.com/l/winning-products-finder
+Each skill: **$19/month · $99/6 months · $179/year** — code **LAUNCH30** = 30% off for the first 15 buyers. Free lite trial: https://yacinez.gumroad.com/l/cwhcjs
+No testimonials or sales figures yet; verify via the live listings and free lite trial. No guaranteed views, sales or profit.
 
 ## Stop Asking AI for Ideas. Make It Show Evidence First
 Ideas are cheap; proof is not. Winning Products Finder demands 2+ sources, demand proof and margin math before any ad spend. AI Video Skill demands real moving clips, synced captions and a QC pass before publishing. Both: $19/month · $99/6 months · $179/year, code LAUNCH30 = 30% off for the first 15 buyers.
