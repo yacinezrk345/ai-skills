@@ -1,5 +1,10 @@
 # AI Skills
 
+## Stop Asking AI for Ideas. Make It Show Evidence First
+Ideas are cheap; proof is not. Winning Products Finder demands 2+ sources, demand proof and margin math before any ad spend. AI Video Skill demands real moving clips, synced captions and a QC pass before publishing. Both: $19/month · $99/6 months · $179/year, code LAUNCH30 = 30% off for the first 15 buyers.
+- AI Video Skill: https://yacinez.gumroad.com/l/lgfxzb (free lite: https://yacinez.gumroad.com/l/cwhcjs)
+- Winning Products Finder: https://yacinez.gumroad.com/l/winning-products-finder
+
 Two AI skills to help you create and sell smarter.
 
 ## 🎬 AI Video Skill
@@ -32,7 +37,6 @@ Use code **`LAUNCH30`** for **30% off** — for the **first 15** customers only.
 - AI Video Skill Free Lite Trial: https://yacinez.gumroad.com/l/cwhcjs
 - Winning Products Finder: https://yacinez.gumroad.com/l/winning-products-finder
 
-
 ## 🔎 Proof & Real Results
 
 No fake claims: as of **December 27, 2026**, we have **not published customer testimonials, sales figures, revenue, ratings, or view counts** for these skills in this repository or on the linked Gumroad listings — so none are claimed here.
@@ -44,4 +48,4 @@ What you can verify yourself before buying:
 - **Free Lite Trial** for AI Video Skill: https://yacinez.gumroad.com/l/cwhcjs — try it before paying.
 - **Listed contents:** AI Video Skill lists 17 reference files and 3 worked examples; Winning Products Finder lists a 6-agent workflow (Market Researcher, Trend Analyst, Competition Analyzer, Profit Calculator, Sourcing Advisor, Launch Planner) and a 111.3 KB ZIP.
 
-Results will only be added to this section when they are real and checkable — with a source, a date, and the customer's permission where a testimonial is quoted. Neither skill guarantees views, sales, or profit; your results depend on your niche, execution, and market conditions.
+Results will only be added to this section when they are real and checkable — with a source, a date, and a link or screenshot to verify.
